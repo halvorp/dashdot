@@ -40,8 +40,8 @@ export class OPNsenseClient {
   }
 
   public async updateAlias(aliasName: string, content: string) {
-    const aliasData = await this.getAlias(aliasName);
-    (aliasData as any).content = content;
+    const aliasData = await this.getAlias(aliasName) as { content: string };
+    aliasData.content = content;
     return this.post(`api/firewall/alias/update/${aliasName}`, aliasData);
   }
 
