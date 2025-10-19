@@ -1,0 +1,13 @@
+{
+    "opnsense": {
+        "api_key": "YOUR_OPNSENSE_API_KEY",
+        "api_secret": "YOUR_OPNSENSE_API_SECRET",
+        "base_url": "https://192.168.1.1/api/"
+    },
+    "transmission": {
+        "host": "192.168.1.2",
+        "port": 30096,
+        "username": "YOUR_TRANSMISSION_USERNAME",
+        "password": "YOUR_TRANSMISSION_PASSWORD"
+    }
+}
